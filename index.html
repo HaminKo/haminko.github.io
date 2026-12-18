@@ -87,6 +87,7 @@
     .projects { display: grid; gap: 0.875rem; }
     @media (min-width: 52rem) {
       .projects { grid-template-columns: 1fr 1fr; }
+      .project:last-child:nth-child(odd) { grid-column: 1 / -1; }
     }
     .project h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.625rem; margin: 0 0 0.25rem; font-size: 1.125rem; font-weight: 600; }
     .status {
@@ -143,7 +144,12 @@
       </article>
       <article class="project">
         <h3>Starcraft Survivors <span class="status">In progress</span></h3>
-        <p>A survivors-like map for StarCraft: Remastered: one hero against waves of Zerg that grow each minute, with a boss at eight minutes. Kills give XP, and each level offers three upgrades to pick from.</p>
+        <p>A survivors-like map for StarCraft: Remastered: one hero against waves of Zerg that grow each minute, with a boss at nine minutes. Kills give XP, and each level offers three upgrades to pick from.</p>
+        <p class="tags">TypeScript &middot; SC4J &middot; SC:R Enhanced</p>
+      </article>
+      <article class="project">
+        <h3>Starcraft Total War <span class="status">Early prototype</span></h3>
+        <p>A map for StarCraft: Remastered with battles in the style of the Total War games: you command whole regiments that march and fight as one. A full battle against the computer can be played; morale is still to come.</p>
         <p class="tags">TypeScript &middot; SC4J &middot; SC:R Enhanced</p>
       </article>
       <article class="project">
@@ -194,6 +200,11 @@
         <p>A replacement for Windows 11&rsquo;s Alt+Tab that shows the switcher on every monitor at once, or only on the one you&rsquo;re using. Type to narrow the list, and press Delete to close a window. Download and run.</p>
         <p class="tags">C# &middot; WPF &middot; Windows</p>
       </a>
+      <article class="project">
+        <h3>clipfit <span class="status">Working</span></h3>
+        <p>Drop a game recording on this small Windows app and it makes an MP4 small enough for Discord that plays right in the chat. It cuts off black bars, and you can pick just a part of a long recording.</p>
+        <p class="tags">Python &middot; tkinter &middot; FFmpeg</p>
+      </article>
       <article class="project">
         <h3>Slide Out <span class="status">Early prototype</span></h3>
         <p>A sliding-block puzzle for the browser in the Klotski family, with irregular boards and awkwardly shaped pieces. Five levels, hints and a level editor so far. Later it becomes co-op: each player controls only some of the pieces.</p>
